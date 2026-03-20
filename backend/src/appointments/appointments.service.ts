@@ -12,7 +12,10 @@ export class AppointmentsService {
   constructor(private prisma: PrismaService) {}
 
   async findAll(query: any) {
-    const { page = 1, limit = 20, doctorId, status, date, patientId } = query;
+    // Conversão segura de string para número para evitar o erro 500 no Prisma
+    const page = Number(query.page) || 1;
+    const limit = Number(query.limit) || 20;
+    const { doctorId, status, date, patientId } = query;
     const skip = (page - 1) * limit;
 
     const where: any = {};

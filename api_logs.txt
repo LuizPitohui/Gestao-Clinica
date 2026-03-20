@@ -1,0 +1,148 @@
+clinic_api  | Prisma schema loaded from prisma/schema.prisma
+clinic_api  | Datasource "db": PostgreSQL database "clinic_db", schema "public" at "postgres:5432"
+clinic_api  | 
+clinic_api  | 1 migration found in prisma/migrations
+clinic_api  | 
+clinic_api  | 
+clinic_api  | No pending migrations to apply.
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +28ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPatientsModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDoctorsModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppointmentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMedicalRecordsModule dependencies initialized[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSpecialtiesModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulesModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInsuranceModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBillingModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNotificationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mReportsModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/v1/auth}:[39m[38;5;3m +37ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/login, POST} route[39m[38;5;3m +2ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/refresh, POST} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/logout, POST} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/me, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/change-password, PUT} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/v1/users}:[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/users, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPatientsController {/api/v1/patients}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/search, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients, POST} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, PUT} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, DELETE} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id/appointments, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id/medical-records, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id/bills, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDoctorsController {/api/v1/doctors}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/doctors, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppointmentsController {/api/v1/appointments}:[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/today, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments, POST} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id, PUT} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id/status, PATCH} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id, DELETE} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMedicalRecordsController {/api/v1/medical-records}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/medical-records, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSpecialtiesController {/api/v1/specialties}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/specialties, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSchedulesController {/api/v1/schedules}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/schedules, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInsuranceController {/api/v1/insurance}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/insurance, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBillingController {/api/v1/billing}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/billing, GET} route[39m[38;5;3m +1ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mNotificationsController {/api/v1/notifications}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/notifications, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mReportsController {/api/v1/reports}:[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reports, GET} route[39m[38;5;3m +0ms[39m
+clinic_api  | [32m[Nest] 1  - [39m03/15/2026, 5:11:22 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +88ms[39m
+clinic_api  | 
+clinic_api  | 🏥  Clinic API iniciada em: http://localhost:3001/api/v1
+clinic_api  | 📚  Swagger docs em:        http://localhost:3001/api/docs
+clinic_api  | 
+clinic_api  | prisma:error 
+clinic_api  | Invalid `prisma.user.findUnique()` invocation:
+clinic_api  | 
+clinic_api  | {
+clinic_api  |   where: {
+clinic_api  |     id: undefined,
+clinic_api  | ?   email?: String,
+clinic_api  | ?   AND?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   OR?: UserWhereInput[],
+clinic_api  | ?   NOT?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   password?: StringFilter | String,
+clinic_api  | ?   role?: EnumRoleFilter | Role,
+clinic_api  | ?   isActive?: BoolFilter | Boolean,
+clinic_api  | ?   refreshToken?: StringNullableFilter | String | Null,
+clinic_api  | ?   createdAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   updatedAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   doctor?: DoctorNullableRelationFilter | DoctorWhereInput | Null,
+clinic_api  | ?   auditLogs?: AuditLogListRelationFilter
+clinic_api  |   }
+clinic_api  | }
+clinic_api  | 
+clinic_api  | Argument `where` of type UserWhereUniqueInput needs at least one of `id` or `email` arguments. Available options are marked with ?.
+clinic_api  | [31m[Nest] 1  - [39m03/15/2026, 5:13:59 PM [31m  ERROR[39m [38;5;3m[ExceptionsHandler] [39m[31m
+clinic_api  | Invalid `prisma.user.findUnique()` invocation:
+clinic_api  | 
+clinic_api  | {
+clinic_api  |   where: {
+clinic_api  |     id: undefined,
+clinic_api  | ?   email?: String,
+clinic_api  | ?   AND?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   OR?: UserWhereInput[],
+clinic_api  | ?   NOT?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   password?: StringFilter | String,
+clinic_api  | ?   role?: EnumRoleFilter | Role,
+clinic_api  | ?   isActive?: BoolFilter | Boolean,
+clinic_api  | ?   refreshToken?: StringNullableFilter | String | Null,
+clinic_api  | ?   createdAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   updatedAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   doctor?: DoctorNullableRelationFilter | DoctorWhereInput | Null,
+clinic_api  | ?   auditLogs?: AuditLogListRelationFilter
+clinic_api  |   }
+clinic_api  | }
+clinic_api  | 
+clinic_api  | Argument `where` of type UserWhereUniqueInput needs at least one of `id` or `email` arguments. Available options are marked with ?.[39m
+clinic_api  | PrismaClientValidationError: 
+clinic_api  | Invalid `prisma.user.findUnique()` invocation:
+clinic_api  | 
+clinic_api  | {
+clinic_api  |   where: {
+clinic_api  |     id: undefined,
+clinic_api  | ?   email?: String,
+clinic_api  | ?   AND?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   OR?: UserWhereInput[],
+clinic_api  | ?   NOT?: UserWhereInput | UserWhereInput[],
+clinic_api  | ?   password?: StringFilter | String,
+clinic_api  | ?   role?: EnumRoleFilter | Role,
+clinic_api  | ?   isActive?: BoolFilter | Boolean,
+clinic_api  | ?   refreshToken?: StringNullableFilter | String | Null,
+clinic_api  | ?   createdAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   updatedAt?: DateTimeFilter | DateTime,
+clinic_api  | ?   doctor?: DoctorNullableRelationFilter | DoctorWhereInput | Null,
+clinic_api  | ?   auditLogs?: AuditLogListRelationFilter
+clinic_api  |   }
+clinic_api  | }
+clinic_api  | 
+clinic_api  | Argument `where` of type UserWhereUniqueInput needs at least one of `id` or `email` arguments. Available options are marked with ?.
+clinic_api  |     at wn (/app/node_modules/@prisma/client/runtime/library.js:29:1363)
+clinic_api  |     at $n.handleRequestError (/app/node_modules/@prisma/client/runtime/library.js:121:6958)
+clinic_api  |     at $n.handleAndLogRequestError (/app/node_modules/@prisma/client/runtime/library.js:121:6623)
+clinic_api  |     at $n.request (/app/node_modules/@prisma/client/runtime/library.js:121:6307)
+clinic_api  |     at async l (/app/node_modules/@prisma/client/runtime/library.js:130:9633)
+clinic_api  |     at async AuthService.refresh (/app/dist/src/auth/auth.service.js:49:22)
+clinic_api  |     at async /app/node_modules/@nestjs/core/router/router-execution-context.js:46:28
+clinic_api  |     at async /app/node_modules/@nestjs/core/router/router-proxy.js:9:17

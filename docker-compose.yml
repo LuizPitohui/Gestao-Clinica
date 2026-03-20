@@ -1,0 +1,131 @@
+version: "3.8"
+
+services:
+  # ==========================================
+  # Banco de Dados e Cache
+  # ==========================================
+  postgres:
+    image: postgres:15-alpine
+    container_name: clinic_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: clinic_db
+      POSTGRES_USER: clinic_user
+      POSTGRES_PASSWORD: clinic_pass
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U clinic_user -d clinic_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - clinic_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: clinic_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - clinic_network
+
+  # ==========================================
+  # API (NestJS)
+  # ==========================================
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: clinic_api
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      # O backend agora encontra o Postgres e o Redis pelos nomes dos serviços na rede interna
+      - DATABASE_URL=postgresql://clinic_user:clinic_pass@postgres:5432/clinic_db
+      - REDIS_URL=redis://redis:6379
+      - NODE_ENV=production
+      - JWT_SECRET=your-super-secret-jwt-key-256-bits-change-me
+      - JWT_REFRESH_SECRET=your-refresh-secret-key-256-bits-change-me
+    command: sh -c "npx prisma migrate deploy && node dist/src/main"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3001/api/docs || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - clinic_network
+
+  # ==========================================
+  # Aplicação Web (Next.js)
+  # ==========================================
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Embutido no build: o que o navegador do usuário vai usar para acessar a API
+        NEXT_PUBLIC_API_URL: http://localhost:3001/api/v1
+    container_name: clinic_web
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      # Usado pelo servidor Next.js internamente na rede do Docker (SSR)
+      API_URL: http://api:3001/api/v1
+    healthcheck:
+      test: ['CMD-SHELL', 'wget -qO- http://localhost:3000/ || exit 1']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - clinic_network
+
+  # ==========================================
+  # Nginx Reverse Proxy (Opcional/Produção)
+  # ==========================================
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: clinic_nginx
+    restart: unless-stopped
+    profiles: [production]
+    ports:
+      - '80:80'
+    volumes:
+      # Caminho ajustado para refletir a nova localização a partir da raiz
+      - ./frontend/nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      web:
+        condition: service_healthy
+    networks:
+      - clinic_network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  clinic_network:
+    name: clinic_network
+    driver: bridge

@@ -55,14 +55,17 @@ export const patientService = {
   search: (q: string) =>
     api.get<Patient[]>('/patients/search', { params: { q } }).then((r) => r.data),
 
+  // Correção: Tipando como PaginatedResponse e retornando r.data.data
   getAppointments: (id: string) =>
-    api.get<Appointment[]>(`/patients/${id}/appointments`).then((r) => r.data),
+    api.get<PaginatedResponse<Appointment>>(`/patients/${id}/appointments`).then((r) => r.data.data),
 
+  // Correção: Tipando como PaginatedResponse e retornando r.data.data
   getMedicalRecords: (id: string) =>
-    api.get<MedicalRecord[]>(`/patients/${id}/medical-records`).then((r) => r.data),
+    api.get<PaginatedResponse<MedicalRecord>>(`/patients/${id}/medical-records`).then((r) => r.data.data),
 
+  // Correção: Tipando como PaginatedResponse e retornando r.data.data
   getBills: (id: string) =>
-    api.get<Bill[]>(`/patients/${id}/bills`).then((r) => r.data),
+    api.get<PaginatedResponse<Bill>>(`/patients/${id}/bills`).then((r) => r.data.data),
 };
 
 // ========================

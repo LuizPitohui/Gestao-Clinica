@@ -77,7 +77,7 @@ export default function NewPatientPage() {
     mutationFn: (data: FormData) => {
       const payload: any = {
         fullName:    data.fullName,
-        cpf:         stripMask(data.cpf),
+        cpf:         stripMask(data.cpf), // Aqui o frontend limpa a máscara antes de mandar pro back
         dateOfBirth: data.dateOfBirth ? new Date(data.dateOfBirth).toISOString() : '',
         gender:      data.gender,
         bloodType:   data.bloodType || undefined,
@@ -133,9 +133,25 @@ export default function NewPatientPage() {
           <Field label="Nome Completo" required error={errors.fullName?.message} full>
             <input {...register('fullName')} className={input} placeholder="Nome completo do paciente" />
           </Field>
+          
+          {/* CAMPO DE CPF COM MÁSCARA APLICADA */}
           <Field label="CPF" required error={errors.cpf?.message}>
-            <input {...register('cpf')} className={input} placeholder="000.000.000-00" />
+            <input 
+              {...register('cpf', {
+                onChange: (e) => {
+                  let value = e.target.value.replace(/\D/g, ''); 
+                  if (value.length > 11) value = value.slice(0, 11); 
+                  value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                  value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                  value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+                  e.target.value = value;
+                }
+              })} 
+              className={input} 
+              placeholder="000.000.000-00" 
+            />
           </Field>
+
           <Field label="Data de Nascimento" required error={errors.dateOfBirth?.message}>
             <input {...register('dateOfBirth')} type="date" className={input} />
           </Field>
